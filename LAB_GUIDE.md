@@ -334,6 +334,12 @@ What a defender running default Windows 11 would — and would not — see. This
 
 ## Legal & Ethical Notice
 
-This material is provided for authorized security training, red team engagements with explicit written permission, and defensive research only. Executing these techniques against systems you do not own or lack authorization to test is illegal. The author and [SCYTHE](https://scythe.io) assume no liability for misuse.
+**This material is published for study and research purposes only.**
+
+It is provided exclusively for educational study, security research, authorized security training, and red team engagements conducted with explicit written permission from the system owner.
+
+It is not intended for and must not be used in any unauthorized activity. Executing these techniques against systems you do not own or lack authorization to test is illegal and may constitute a criminal offense in most jurisdictions. Run everything in an isolated lab environment.
+
+The author, [SCYTHE](https://scythe.io), and [CROSS-INTEL](https://cross-intel.com) assume no liability for misuse. Responsibility for any use of this material rests entirely with the person performing it.
 
 Released under the [MIT License](LICENSE).
