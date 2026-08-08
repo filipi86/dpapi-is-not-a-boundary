@@ -9,7 +9,7 @@
 **Workshop Lab Guide — Red Team Village**
 
 **Filipi Pires**
-Head of Technical Advocacy at SCYTHE and Founder and CEO — CROSS-INTEL
+Head of Technical Advocacy at [SCYTHE](https://scythe.io) and Founder and CEO — [CROSS-INTEL](https://cross-intel.com)
 
 *All open-source tooling · No zero-days · No commercial C2*
 
@@ -334,4 +334,6 @@ What a defender running default Windows 11 would — and would not — see. This
 
 ## Legal & Ethical Notice
 
-This material is provided for authorized security training, red team engagements with explicit written permission, and defensive research only. Executing these techniques against systems you do not own or lack authorization to test is illegal. The author and SCYTHE assume no liability for misuse.
+This material is provided for authorized security training, red team engagements with explicit written permission, and defensive research only. Executing these techniques against systems you do not own or lack authorization to test is illegal. The author and [SCYTHE](https://scythe.io) assume no liability for misuse.
+
+Released under the [MIT License](LICENSE).

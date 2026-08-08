@@ -15,6 +15,7 @@
   <img src="https://img.shields.io/badge/Target-Windows%2011%2021H2-blue?style=flat-square" alt="Target">
   <img src="https://img.shields.io/badge/Tooling-100%25%20Open%20Source-brightgreen?style=flat-square" alt="Tooling">
   <img src="https://img.shields.io/badge/Zero--Days-None-lightgrey?style=flat-square" alt="No zero-days">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow?style=flat-square" alt="License: MIT"></a>
 </p>
 
 ---
@@ -28,7 +29,7 @@ Everything here runs with **open-source tooling**. No zero-days. No commercial C
 The point is not that any single step is novel. The point is the **close-loop**: a single user-context session produces both the DPAPI-encrypted loot *and* the master key that unlocks it. DPAPI protects data at rest against another user — it does not protect against an operator who already owns the host.
 
 **Presented by [Filipi Pires](https://github.com/filipi86)**
-Head of Technical Advocacy at SCYTHE · Founder and CEO at CROSS-INTEL
+Head of Technical Advocacy at [SCYTHE](https://scythe.io) · Founder and CEO at [CROSS-INTEL](https://cross-intel.com)
 
 ---
 
@@ -104,6 +105,7 @@ Head of Technical Advocacy at SCYTHE · Founder and CEO at CROSS-INTEL
 .
 ├── README.md                     # You are here
 ├── LAB_GUIDE.md                  # Full step-by-step workshop guide
+├── LICENSE                       # MIT
 ├── slides/
 │   └── DPAPI-Is-Not-a-Boundary-RTV-2026.pdf
 └── assets/
@@ -116,7 +118,13 @@ Head of Technical Advocacy at SCYTHE · Founder and CEO at CROSS-INTEL
 
 This material is provided for **authorized security training**, red team engagements with **explicit written permission**, and defensive research only.
 
-Executing these techniques against systems you do not own or lack authorization to test is **illegal**. Run this in an isolated lab. The author and SCYTHE assume no liability for misuse.
+Executing these techniques against systems you do not own or lack authorization to test is **illegal**. Run this in an isolated lab. The author and [SCYTHE](https://scythe.io) assume no liability for misuse.
+
+---
+
+## License
+
+Released under the [MIT License](LICENSE) — free to use, adapt, and share, including for training and commercial engagements. Attribution is appreciated.
 
 ---
 
