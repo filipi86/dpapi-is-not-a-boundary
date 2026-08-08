@@ -11,6 +11,7 @@
 
 <p align="center">
   <a href="#lab-guide"><img src="https://img.shields.io/badge/Lab%20Guide-Step%20by%20Step-red?style=flat-square" alt="Lab Guide"></a>
+  <a href="slides/DPAPI-Is-Not-a-Boundary-RTV-2026.pdf"><img src="https://img.shields.io/badge/Slides-PDF-orange?style=flat-square" alt="Slides"></a>
   <img src="https://img.shields.io/badge/Target-Windows%2011%2021H2-blue?style=flat-square" alt="Target">
   <img src="https://img.shields.io/badge/Tooling-100%25%20Open%20Source-brightgreen?style=flat-square" alt="Tooling">
   <img src="https://img.shields.io/badge/Zero--Days-None-lightgrey?style=flat-square" alt="No zero-days">
@@ -31,11 +32,14 @@ Head of Technical Advocacy at SCYTHE · Founder and CEO at CROSS-INTEL
 
 ---
 
+## Materials
+
+| | |
+|---|---|
+| **[Lab Guide → LAB_GUIDE.md](LAB_GUIDE.md)** | Full step-by-step walkthrough. Every command is meant to be run live — copy each block, run it in order, and confirm the expected result before moving on. |
+| **[Slides → PDF](slides/DPAPI-Is-Not-a-Boundary-RTV-2026.pdf)** | The workshop deck as presented at Red Team Village. |
+
 ## Lab Guide
-
-> **[Full step-by-step lab guide → LAB_GUIDE.md](LAB_GUIDE.md)**
-
-Every command is meant to be run live. Copy each block, run it in order, and confirm the expected result before moving on.
 
 ### Kill Chain
 
@@ -100,6 +104,8 @@ Every command is meant to be run live. Copy each block, run it in order, and con
 .
 ├── README.md                     # You are here
 ├── LAB_GUIDE.md                  # Full step-by-step workshop guide
+├── slides/
+│   └── DPAPI-Is-Not-a-Boundary-RTV-2026.pdf
 └── assets/
     └── red-team-village.png      # Red Team Village logo
 ```
